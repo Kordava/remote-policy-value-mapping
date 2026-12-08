@@ -1,0 +1,13 @@
+{
+  "settings": {
+    "overlayEnabled": false,
+    "idleTimeout": 0,
+    "title": "",
+    "tone": "neutral"
+  },
+  "explicit": {
+    "show_overlay": "overlayEnabled",
+    "idle_seconds": "idleTimeout",
+    "display_title": "title"
+  }
+}

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "remote-policy-value-mapping"
+description = "Remote Policy Value Mapping"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+remote-policy-value-mapping = "remote_policy_value_mapping:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["remote_policy_value_mapping"]
